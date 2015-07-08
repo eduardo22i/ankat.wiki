@@ -5,11 +5,11 @@ Ankat is an app that lets get places recommendations based on your preferences, 
 
 # Audience
 
-Ankat targeting is people who want to discover new places, and save money. Business can use Ankat get more customers know their place. The app age range is widely open. 
+Ankat targeting is people who want to discover new places, and save money. Business can use Ankat to get more customers to know their place. The app age range is wide. 
 
 Ankat would have 3 types of potencial users:
 * Travellers searching for offers on a city
-* People who wants to discover new places
+* People who want to discover new places
 * Business that want to get known by new customers
 
 Users can use Ankat at any time of day. For example when searching for breakfast, lunch, dinner, tea/coffee time.
@@ -17,7 +17,7 @@ Users can use Ankat at any time of day. For example when searching for breakfast
 
 # Experience
 
-It's lunch time in San Francisco. Jose a visitor, is not sure what to eat. He has many options and he is worry of the lunch cost, too. 
+It's lunch time in San Francisco. Jose is a visitor, and is not sure what he wants to eat. He has many options and he is worried about the lunch cost, too. 
 
 Don't worry Jose, **Ankat** can help you. Ankat will search offers near Jose's location, and recommend the best option for him.
 

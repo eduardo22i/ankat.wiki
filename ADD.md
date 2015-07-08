@@ -53,7 +53,17 @@ Don't worry Jose, **Ankat** can help you. Ankat will search offers near Jose's l
 ## Data Models
 
 * Recommendation 
+ - Name
+ - Description
+ - Image
+ - Address
+ - User
 * User
+ - Name
+ - Profile Photo
+ - Email
+ - Username
+ - Password
 
 # MVP Milestones
 

@@ -53,6 +53,13 @@ Everyone can announce in Ankat. Enrique is having a barbecue this sunday, and he
 
 ## Data Models
 
+* User
+ - Name
+ - Profile Photo
+ - Email
+ - Username
+ - Password
+ - (n)-> Prefences 
 * Recommendation 
  - Name
  - Description
@@ -60,12 +67,14 @@ Everyone can announce in Ankat. Enrique is having a barbecue this sunday, and he
  - Address
  - Price
  - User
-* User
+ - Subcategory
+* Category
  - Name
- - Profile Photo
- - Email
- - Username
- - Password
+* Subcategory
+ - Name
+ - Category
+* Preference
+ - Caption
 
 ##Similar Apps
 

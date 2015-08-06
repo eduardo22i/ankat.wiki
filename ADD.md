@@ -1,7 +1,7 @@
 Welcome to the ankat wiki!
 # Objective
 
-Ankat is an app that lets get places recommendations based on your preferences, current location and time.
+Ankat is an app that lets get and make food recommendations based on your preferences, current location and time.
 
 # Audience
 
